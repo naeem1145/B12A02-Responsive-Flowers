@@ -1,0 +1,6 @@
+@import url('https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap');
+
+
+
+/* Tailwind CSS is now handling the styling via CDN in index.html */
+/* Keeping this file for the font import or any custom overrides not possible with utility classes */

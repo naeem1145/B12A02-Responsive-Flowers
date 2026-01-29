@@ -1,0 +1,351 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Flower Shop</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="tailwind.config.js"></script>
+    <style>
+        
+        /* Custom Keyframe for slow spin if needed, though animate-spin is available */
+        @keyframes spin-slow {
+            from {
+                transform: rotate(0deg);
+            }
+
+            to {
+                transform: rotate(360deg);
+            }
+        }
+
+        .animate-spin-slow {
+            animation: spin-slow 10s linear infinite;
+        }
+    </style>
+</head>
+
+<body class="font-sans m-0 p-0 box-border bg-[#F5F8FF]">
+
+    <!-- Header Section -->
+    <nav class="">
+        <div class="container mx-auto px-5 py-5 flex justify-between items-center">
+            <div class="flex items-center gap-4">
+                <img src="assets/logo.png" alt="Flower Shop Logo" class="h-82">
+
+            </div>
+
+            <!-- Navbar Links (Hidden on Mobile) -->
+            <ul class="hidden md:flex gap-8 list-none items-center">
+                <li><a href="#" class="text-text-dark font-medium no-underline hover:text-primary transition">Home</a>
+                </li>
+                <li><a href="#" class="text-text-dark font-medium no-underline hover:text-primary transition">Shop
+                        Us</a></li>
+                <li><a href="#" class="text-text-dark font-medium no-underline hover:text-primary transition">About
+                        us</a></li>
+                <!-- Cart Icon (Visible on all, specifics for mobile) -->
+                <div class="flex items-center gap-2">
+                    <button class="cart-btn bg-none border-none cursor-pointer ">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path
+                                d="M9 20C9 21.1046 8.10457 22 7 22C5.89543 22 5 21.1046 5 20C5 18.8954 5.89543 18 7 18C8.10457 18 9 18.8954 9 20Z"
+                                fill="#272727" />
+                            <path
+                                d="M21 20C21 21.1046 20.1046 22 19 22C17.8954 22 17 21.1046 17 20C17 18.8954 17.8954 18 19 18C20.1046 18 21 18.8954 21 20Z"
+                                fill="#272727" />
+                            <path
+                                d="M1 1H4L6.68 14.39C6.77144 14.8504 7.02191 15.264 7.38755 15.5583C7.75318 15.8526 8.2107 16.009 8.68 16H19.4C19.8693 16.009 20.3268 15.8526 20.6925 15.5583C21.0581 15.264 21.3086 14.8504 21.4 14.39L23 6H6"
+                                stroke="#272727" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+                        </svg>
+                    </button>
+                    <div> Cart (56$)</div>
+                </div>
+            </ul>
+
+
+        </div>
+    </nav>
+
+    <!-- Banner Section -->
+    <header class="py-12 md:py-16">
+        <div class="container mx-auto px-5 flex flex-col-reverse md:flex-row items-center justify-between">
+            <div class="w-full md:w-1/2 mt-8 md:mt-0 md:pr-12 text-center md:text-left">
+                <h1 class="text-4xl md:text-[80px] leading-tight font-extrabold text-text-dark mb-5">ALWAYS <span
+                        class="text-[#E95A08]">FRESH
+                    FLOWERS </span> </h1>
+                <p class="text-text-gray text-lg leading-relaxed mb-8 max-w-2xl mx-auto md:mx-0">It is a long
+                    established fact that a reader will be distracted by the readable content of a page when looking at
+                    its layout. The point of using Lorem Ipsum is that it has a more-or-less normal distribution of
+                    letters.</p>
+                <button
+                    class="bg-primary text-white px-6 py-3 rounded-lg text-xl font-bold hover:bg-opacity-90 transition">Shop
+                    Now</button>
+            </div>
+            <div class="w-full md:w-1/2 flex justify-center md:justify-end">
+                <img src="assets/hero-flower.png" alt="Beautiful Flowers" class="max-w-full h-auto">
+            </div>
+        </div>
+    </header>
+
+    <!-- Plants Section -->
+    <section class="container mx-auto px-5 py-24">
+        <div class="text-center mb-12">
+            <h2 class="text-4xl font-extrabold text-text-dark mb-2"><span class="text-[#E95A08]"> Our </span>Plants</h2>
+            <p class="text-text-gray text-lg">We grow the best plants for you to choose from.</p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 ">
+            <!-- Card 1 -->
+            <div class="p-4 text-center">
+                <div class=" p-10 rounded-t-lg flex items-center justify-center mb-4">
+                    <img src="assets/sample-flower-image.png" alt="Flower" class="h-[200px] object-contain">
+                </div>
+                <h3 class="text-xl font-bold text-text-dark mb-2">Lily Blossom</h3>
+                <p class="text-lg text-text-gray mb-4">$20.00</p>
+                <button
+                    class="btn-add-cart border border-text-dark px-5 py-2 rounded font-semibold text-text-dark border-none bg-[#E95A08] hover:bg-primary hover:border-primary hover:text-white transition duration-300">Add
+                    to Cart</button>
+            </div>
+            <!-- Card 2 -->
+            <div class="p-4 text-center">
+                <div class=" p-10 rounded-t-lg flex items-center justify-center mb-4">
+                    <img src="assets/sample-flower-image.png" alt="Flower" class="h-[200px] object-contain">
+                </div>
+                <h3 class="text-xl font-bold text-text-dark mb-2">Rose Petal</h3>
+                <p class="text-lg text-text-gray mb-4">$25.00</p>
+                <button
+                    class="btn-add-cart  border-none bg-[#E95A08] border border-text-dark px-5 py-2 rounded font-semibold text-text-dark hover:bg-primary hover:border-primary hover:text-white transition duration-300">Add
+                    to Cart</button>
+            </div>
+            <!-- Card 3 -->
+            <div class="p-4 text-center">
+                <div class=" p-10 rounded-t-lg flex items-center justify-center mb-4">
+                    <img src="assets/sample-flower-image.png" alt="Flower" class="h-[200px] object-contain">
+                </div>
+                <h3 class="text-xl font-bold text-text-dark mb-2">Tulip Mania</h3>
+                <p class="text-lg text-text-gray mb-4">$18.00</p>
+                <button
+                    class="btn-add-cart border-none bg-[#E95A08] border border-text-dark px-5 py-2 rounded font-semibold text-text-dark hover:bg-primary hover:border-primary hover:text-white transition duration-300">Add
+                    to Cart</button>
+            </div>
+            <!-- Card 4 -->
+            <div class="p-4 text-center">
+                <div class=" p-10 rounded-t-lg flex items-center justify-center mb-4">
+                    <img src="assets/sample-flower-image.png" alt="Flower" class="h-[200px] object-contain">
+                </div>
+                <h3 class="text-xl font-bold text-text-dark mb-2">Sunflower</h3>
+                <p class="text-lg text-text-gray mb-4">$15.00</p>
+                <button
+                    class="btn-add-cart  border-none bg-[#E95A08]  border border-text-dark px-5 py-2 rounded font-semibold text-text-dark hover:bg- hover:border-primary hover:text-white transition duration-300">Add
+                    to Cart</button>
+            </div>
+            <!-- Card 5 -->
+            <div class="p-4 text-center">
+                <div class=" p-10 rounded-t-lg flex items-center justify-center mb-4">
+                    <img src="assets/sample-flower-image.png" alt="Flower" class="h-[200px] object-contain">
+                </div>
+                <h3 class="text-xl font-bold text-text-dark mb-2">Orchid</h3>
+                <p class="text-lg text-text-gray mb-4">$30.00</p>
+                <button
+                    class="btn-add-cart border-none bg-[#E95A08] border border-text-dark px-5 py-2 rounded font-semibold text-text-dark hover:bg-primary hover:border-primary hover:text-white transition duration-300">Add
+                    to Cart</button>
+            </div>
+            <!-- Card 6 -->
+            <div class="p-4 text-center">
+                <div class=" p-10 rounded-t-lg flex items-center justify-center mb-4">
+                    <img src="assets/sample-flower-image.png" alt="Flower" class="h-[200px] object-contain">
+                </div>
+                <h3 class="text-xl font-bold text-text-dark mb-2">Daisy</h3>
+                <p class="text-lg text-text-gray mb-4">$12.00</p>
+                <button
+                    class="btn-add-cart border-none bg-[#E95A08]  border border-text-dark px-5 py-2 rounded font-semibold text-text-dark hover:bg-primary hover:border-primary hover:text-white transition duration-300">Add
+                    to Cart</button>
+            </div>
+            <!-- Card 7 -->
+            <div class="p-4 text-center">
+                <div class=" p-10 rounded-t-lg flex items-center justify-center mb-4">
+                    <img src="assets/sample-flower-image.png" alt="Flower" class="h-[200px] object-contain">
+                </div>
+                <h3 class="text-xl font-bold text-text-dark mb-2">Lavender</h3>
+                <p class="text-lg text-text-gray mb-4">$22.00</p>
+                <button
+                    class="btn-add-cart border-none bg-[#E95A08] border border-text-dark px-5 py-2 rounded font-semibold text-text-dark hover:bg-primary hover:border-primary hover:text-white transition duration-300">Add
+                    to Cart</button>
+            </div>
+            <!-- Card 8 -->
+            <div class="p-4 text-center">
+                <div class="p-10 rounded-t-lg flex items-center justify-center mb-4">
+                    <img src="assets/sample-flower-image.png" alt="Flower" class="h-[200px] object-contain">
+                </div>
+                <h3 class="text-xl font-bold text-text-dark mb-2">Jasmine</h3>
+                <p class="text-lg text-text-gray mb-4">$28.00</p>
+                <button
+                    class="btn-add-cart border-none bg-[#E95A08] border border-text-dark px-5 py-2 rounded font-semibold text-text-dark hover:bg-primary hover:border-primary hover:text-white transition duration-300">Add
+                    to Cart</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Plants Lover Section -->
+    <section class="bg-bg-light py-20">
+        <div class="container mx-auto px-5 flex flex-col md:flex-row items-center gap-12">
+            <div class="w-full md:w-1/2 relative">
+                <img src="assets/flower-store.png" alt="Plants Lover" class="w-full rounded-lg">
+                <!-- Trusted Badge (Desktop Only) -->
+                <div class="hidden md:block absolute -top-16 -right-14 max-w-[220px]">
+                    <img src="assets/trusted-badge.png" alt="Trusted Badge" class="animate-spin-slow">
+                </div>
+            </div>
+            <div class="w-full md:w-1/2 mt-8 md:mt-0 text-left">
+                <h2 class="text-4xl font-extrabold text-text-dark mb-5 leading-tight">Flower & Plants <br> Lover</h2>
+                <p class="text-text-gray text-lg leading-relaxed mb-6">It is a long established fact that a reader will
+                    be distracted by the readable content of a page when looking at its layout.</p>
+                <ul class="list-none pl-0">
+                    <li
+                        class="relative mb-3 pl-6 text-text-gray leading-7 before:content-['✔'] before:absolute before:left-0 before:text-primary before:font-bold">
+                        It is a long established fact that a reader will be distracted by the readable content.</li>
+                    <li
+                        class="relative mb-3 pl-6 text-text-gray leading-7 before:content-['✔'] before:absolute before:left-0 before:text-primary before:font-bold">
+                        It is a long established fact that a reader will be distracted by the readable content.</li>
+                    <li
+                        class="relative mb-3 pl-6 text-text-gray leading-7 before:content-['✔'] before:absolute before:left-0 before:text-primary before:font-bold">
+                        It is a long established fact that a reader will be distracted by the readable content.</li>
+                </ul>
+                <button
+                    class="bg-primary text-white px-6 py-3 rounded-lg text-xl font-bold hover:bg-opacity-90 transition mt-5">Read
+                    More</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Latest Deals Section (Challenge) -->
+
+    <section class="container mx-auto px-5 py-20 ">
+
+        <div class="text-center mb-12 ">
+            <h2 class="text-4xl font-extrabold text-text-dark mb-2">Latest Deals</h2>
+            <p class="text-text-gray text-lg">Don't miss out on our latest offers.</p>
+        </div>
+
+        <div class="max-w-6xl mx-auto p-4">
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
+
+                <!-- Left column (2 stacked images) -->
+                <div class="grid grid-rows-2 gap-4 md:col-span-1">
+
+                    <!-- Top Left Card -->
+                    <div class="relative rounded-xl overflow-hidden">
+                        <img src="/assets/deal-bloom.png" alt="Bloom Plant" class="w-full h-full object-cover">
+                        <div class="absolute inset-0 bg-black/40 flex flex-col justify-center items-center text-white">
+                            <h3 class="text-lg font-semibold">60% Off | Bloom Plant</h3>
+                            <button class="mt-2 underline">Shop Now</button>
+                        </div>
+                    </div>
+
+                    <!-- Bottom Left Card -->
+                    <div class="relative rounded-xl overflow-hidden">
+                        <img src="/assets/deal-ana.png" alt="Ana Plant" class="w-full h-full object-cover">
+                        <div class="absolute inset-0 bg-black/40 flex flex-col justify-center items-center text-white">
+                            <h3 class="text-lg font-semibold">30% Off | Ana Plant</h3>
+                            <button class="mt-2 underline">Shop Now</button>
+                        </div>
+                    </div>
+
+                </div>
+
+                <!-- Right Large Card -->
+                <div class="relative rounded-xl overflow-hidden md:col-span-2">
+                    <img src="/assets/deal-zabo.png" alt="Zabo Plant" class="w-full h-full object-cover">
+                    <div class="absolute inset-0 bg-black/40 flex flex-col justify-center items-center text-white">
+                        <h2 class="text-3xl font-bold">25% Off | Zabo Plant</h2>
+                        <button class="mt-4 text-lg underline">Shop Now</button>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+
+
+    </section>
+
+    <!-- Join Section -->
+    <section class="py-24 bg-cover bg-center flex items-center justify-center p-5"
+        style="background-image: url('assets/news-letter-bg.png');">
+        <div class="container w-7xl text-center ">
+            <h2 class="text-4xl font-extrabold text-white mb-8">Join The Colorful Bunch!</h2>
+            <div class="flex flex-col md:flex-row justify-center gap-4 max-w-xl mx-auto">
+                <input type="email" placeholder="Your Email Address"
+                    class="flex-1 p-4 border border-transparent rounded-lg text-base bg-white outline-none focus:ring-2 focus:ring-primary">
+                <button
+                    class="bg-primary text-white px-6 py-3 rounded-lg text-xl font-bold hover:bg-opacity-90 transition">Subscribe</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer Section -->
+   <footer class="bg-footer-bg py-20 pb-8">
+  <div class="container mx-auto px-5">
+    
+    <!-- Top Footer -->
+    <div class="flex flex-col md:flex-row justify-between gap-12 mb-12">
+
+      <!-- LEFT: Logo + text -->
+      <div class="max-w-sm">
+        <div class="flex items-center gap-3 mb-3">
+          <img src="assets/logo.png" alt="Flower Shop Logo" class="h-10">
+        </div>
+        <p class="text-black/70 leading-relaxed">
+          It is a long established fact that a reader will be distracted by the
+          readable content of a page when looking at its layout.
+        </p>
+      </div>
+
+      <!-- CENTER: Menu lists -->
+      <div class="grid grid-cols-3 gap-x-10 gap-y-3 text-center md:text-left">
+        <ul class="space-y-3">
+          <li><a href="#" class="text-black/70 hover:text-primary">Home</a></li>
+          <li><a href="#" class="text-black/70 hover:text-primary">About Us</a></li>
+          <li><a href="#" class="text-black/70 hover:text-primary">Blog</a></li>
+          <li><a href="#" class="text-black/70 hover:text-primary">FAQ</a></li>
+          <li><a href="#" class="text-black/70 hover:text-primary">Contact Us</a></li>
+        </ul>
+
+        <ul class="space-y-3">
+          <li><a href="#" class="text-black/70 hover:text-primary">Features</a></li>
+          <li><a href="#" class="text-black/70 hover:text-primary">Pricing</a></li>
+          <li><a href="#" class="text-black/70 hover:text-primary">Privacy Policy</a></li>
+          <li><a href="#" class="text-black/70 hover:text-primary">Terms of Service</a></li>
+          <li><a href="#" class="text-black/70 hover:text-primary">Help Center</a></li>
+        </ul>
+      </div>
+
+      <!-- RIGHT: Social icons -->
+      <div class="flex md:flex-row gap-4 items-center md:items-start">
+        <a href="#"><img src="assets/icon-twitter.png" class="w-6 h-6 hover:opacity-80"></a>
+        <a href="#"><img src="assets/icon-linkedin.png" class="w-6 h-6 hover:opacity-80"></a>
+        <a href="#"><img src="assets/icon-youtube.png" class="w-6 h-6 hover:opacity-80"></a>
+      </div>
+
+    </div>
+
+
+      </div>
+</footer>
+
+    <script>
+        // Optional: Show Alert when "Add to Cart" is clicked
+        document.addEventListener('DOMContentLoaded', () => {
+            const addButtons = document.querySelectorAll('.btn-add-cart');
+            addButtons.forEach(button => {
+                button.addEventListener('click', () => {
+                    alert("Flower Added to Cart");
+                });
+            });
+        });
+    </script>
+
+</body>
+
+</html>
